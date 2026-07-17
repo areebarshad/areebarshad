@@ -1,5 +1,5 @@
 # 💫 About Me:
-Rising junior at Virginia Tech double majoring in Data Science and Statistics (minors in Math & Economics). I build quantitative finance tools and ML pipelines — options pricers, portfolio optimizers, sector alpha models — and I've worked with production-scale data systems in internships. I care about statistical rigor: proper temporal validation, variance reduction, no data leakage.<br><br>---<br>
+Rising junior at Virginia Tech double majoring in Data Science and Statistics (minors in Math & Economics). I build quantitative finance tools and ML pipelines, and I've worked with production-scale data systems in internships. I'd rather report a 54% accuracy that's real than an 87% that isn't.
 
 ## I'm currently working on: 
 Contributing to open source, continuously retraining and stress-testing my models, and keeping my codebases sharp as new data comes in. 
