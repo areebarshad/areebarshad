@@ -1,5 +1,5 @@
 # 💫 About Me:
-Rising junior at Virginia Tech double majoring in Data Science and Statistics (minors in Math & Economics). I build quantitative finance tools and ML pipelines, and I've worked with production-scale data systems in internships. I'd rather report a 54% accuracy that's real than an 87% that isn't.
+Rising junior at Virginia Tech double majoring in Data Science and Statistics (minors in Mathematics & Economics). I build quantitative finance tools and ML pipelines, and I've worked with production-scale data systems in internships. I'd rather report a 54% accuracy that's real than an 87% that isn't.
 
 ## I'm currently working on: 
 Contributing to open source, continuously retraining and stress-testing my models, and keeping my codebases sharp as new data comes in. 
@@ -8,17 +8,17 @@ Contributing to open source, continuously retraining and stress-testing my model
 Quantitative finance tools, financial ML pipelines, or anything at the intersection of statistics and systems — backtesting frameworks, portfolio optimization, signal research, or production deployments of data-heavy models.
 
 ## I'm looking for help with: 
-Deep learning fundamentals and PyTorch — my current stack is classical ML (LightGBM, Scikit-Learn, cvxpy) and I'm actively closing that gap. Also interested in learning from anyone who has built production quant systems beyond the academic/personal-project scale.
+Deep learning fundamentals and PyTorch, my current stack is classical ML (LightGBM, Scikit-Learn, cvxpy) and I'm actively closing that gap. Also interested in learning from anyone who has built production quant systems beyond the academic/personal-project scale.
 
 ## I'm currently learning: 
 
 PyTorch and deep learning foundations. Also deepening my understanding of stochastic calculus and risk-neutral pricing beyond what I've implemented in my option pricer. On the tooling side, I'm learning how to incorporate AI into my workflows and exploring AI engineering more broadly.
 
 ## Ask me about: 
-Data leakage in financial ML — specifically why fitting your StandardScaler and PCA globally before a TimeSeriesSplit walk-forward loop silently invalidates your out-of-sample results, and how to fix it at the fold level. Also ask me about variance reduction in Monte Carlo: I've implemented the Kemna-Vorst geometric control variate for Asian option pricing and achieved a variance reduction factor of 0.0007 — equivalent-precision results with 1,291× fewer simulation paths than crude MC.
+Walk-forward validation done right: per-fold scaler and PCA fitting, not global. And control variate Monte Carlo: using a geometric Asian closed-form to make arithmetic Asian pricing dramatically more efficient.
 
 ## Fun fact: 
-My original passion was marine biology. Then I discovered that following your passion doesn't always pay the bills — so I pivoted to pricing derivatives and building ML pipelines instead. Turns out I'm equally fascinated by both; one just has better exit opportunities.
+My original passion was marine biology. Then I discovered that following your passion doesn't always pay the bills, so I pivoted to pricing derivatives and building ML pipelines instead. Turns out I'm equally fascinated by both; one just has better exit opportunities.
 
 
 ## 🌐 Socials:
